@@ -8447,7 +8447,177 @@ export const generatedSeoPages = [
     ],
     "version": "2.31.3"
   }
-},//23september2026
+},
+  {
+  "path": "/invoice-management-system",
+  "heading": "GST Invoice Management System in Microsoft Dynamics 365 Business Centra",
+  "title": "GST Invoice Management System in Business Central",
+  "description": "Learn how GST Invoice Management System (IMS) works in Microsoft Dynamics 365 Business Central. Manage supplier invoices, review ITC eligibility, improve reconciliation and streamline GST compliance.",
+  "excerpt": "Discover how GST Invoice Management System (IMS) in Microsoft Dynamics 365 Business Central helps businesses review supplier invoices, manage input tax credit (ITC), and improve GST reconciliation.\nCopy excerpt",
+  "keywords": [
+    "Invoice Management System",
+    "invoice management system",
+    "PunjabBulls",
+    "ERP",
+    "Microsoft Dynamics 365 Business Central",
+    "GST Invoice Management System",
+    "Invoice Management System in Business Central",
+    "GST IMS",
+    "Input Tax Credit (ITC)",
+    "GST invoice reconciliation",
+    "Supplier invoice management",
+    "GST compliance automation"
+  ],
+  "canonical": "/invoice-management-system",
+  "prerender": true,
+  "sitemap": true,
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "ogImage": "https://res.cloudinary.com/ducv9j3hj/image/upload/v1773730691/blog_images/ua75vw2uhyahk9skdjbh.jpg",
+  "coverImage": {
+    "url": "https://res.cloudinary.com/ducv9j3hj/image/upload/v1773730691/blog_images/ua75vw2uhyahk9skdjbh.jpg",
+    "alt": "Invoice Management System"
+  },
+  "showInMoreMenu": true,
+  "showInFooter": true,
+  "showInRelatedSection": true,
+  "navLabel": "Invoice Management System",
+  "order": 99,
+  "content": {
+    "time": 1772693600182,
+    "blocks": [
+      {
+        "id": "INogW9oCka",
+        "type": "paragraph",
+        "data": {
+          "text": "We are glad to inform you that&nbsp;<b>IMS&nbsp;(Invoice Management System) functionality has been implemented and is now available in Microsoft Dynamics Business Central</b>. This enhancement enables better control, higher accuracy, and stronger governance over GST Input Tax Credit (ITC)&nbsp;by aligning ERP processes directly with the latest GST compliance framework.With&nbsp;IMS&nbsp;integrated into Business Central, your team can&nbsp;<b>monitor supplier invoices, manage ITC eligibility, and maintain a clear audit trail</b>&nbsp;directly from the system. This reduces manual reconciliation, improves compliance discipline, and gives management clearer visibility over GST credits.For a&nbsp;<b>live demonstration or detailed walkthrough of&nbsp;IMS&nbsp;in Business Central</b>, please feel free to&nbsp;<b>contact our team</b>, and we will be happy to arrange a session.<b>How&nbsp;IMS&nbsp;Replaces GSTR-2A and GSTR-2B</b>Earlier:"
+        }
+      },
+      {
+        "id": "6lFpt5MwiQ",
+        "type": "list",
+        "data": {
+          "style": "unordered",
+          "items": [
+            {
+              "content": "GSTR-2A&nbsp;was a dynamic statement that kept changing as and when suppliers filed or amended GSTR-1.",
+              "items": []
+            },
+            {
+              "content": "GSTR-2B&nbsp;was a static monthly statement used as the base for ITC claims.",
+              "items": []
+            },
+            {
+              "content": "The recipient had limited control and mainly relied on manual reconciliation to decide ITC eligibility.",
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "aB3nUhsQUn",
+        "type": "paragraph",
+        "data": {
+          "text": "With the introduction of&nbsp;<b>IMS</b>:"
+        }
+      },
+      {
+        "id": "Q6wIThDbie",
+        "type": "list",
+        "data": {
+          "style": "unordered",
+          "items": [
+            {
+              "content": "Every invoice uploaded by the supplier appears in the&nbsp;IMS&nbsp;dashboard.",
+              "items": []
+            },
+            {
+              "content": "The recipient must take an action on each invoice:",
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "4KLk3_U9dT",
+        "type": "paragraph",
+        "data": {
+          "text": "In simple terms,IMStransforms GSTR-2A / 2B from a&nbsp;passive viewing mechanism&nbsp;into an action-based control system, where ITC eligibility is driven by the recipient’s confirmation.<b>Impact on ITC</b>"
+        }
+      },
+      {
+        "id": "2RzNBZ4tvc",
+        "type": "list",
+        "data": {
+          "style": "unordered",
+          "items": [
+            {
+              "content": "Only&nbsp;accepted invoices&nbsp;are considered for ITC",
+              "items": []
+            },
+            {
+              "content": "Rejected or pending invoices do&nbsp;not&nbsp;form part of ITC",
+              "items": []
+            },
+            {
+              "content": "Significantly reduces mismatches, reversals, and GST notices",
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "xSCHRF5DeC",
+        "type": "paragraph",
+        "data": {
+          "text": "<b>Why&nbsp;IMS&nbsp;in Business Central Matters</b>"
+        }
+      },
+      {
+        "id": "5V8J29aLrQ",
+        "type": "list",
+        "data": {
+          "style": "unordered",
+          "items": [
+            {
+              "content": "Centralized GST and ITC control within ERP",
+              "items": []
+            },
+            {
+              "content": "Improved vendor reconciliation",
+              "items": []
+            },
+            {
+              "content": "Reduced dependency on Excel-based processes",
+              "items": []
+            },
+            {
+              "content": "Faster month-end and GST return finalization",
+              "items": []
+            },
+            {
+              "content": "Stronger compliance and audit readiness",
+              "items": []
+            }
+          ]
+        }
+      },
+      {
+        "id": "W969ei5kW1",
+        "type": "paragraph",
+        "data": {
+          "text": "Please reach out to&nbsp;<b>our team for a demo or further clarification</b>&nbsp;on how&nbsp;IMS&nbsp;in Business Central can help streamline and strengthen your GST compliance process\n\n"
+        }
+      }
+    ],
+    "version": "2.31.3"
+  }
+},
+  
+  
+  
+  
+  //13october2026
         
         
  
