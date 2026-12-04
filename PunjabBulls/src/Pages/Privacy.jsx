@@ -120,6 +120,36 @@ const PrivacyPolicy = () => {
             </ul>
           </div>
 
+
+
+
+                    {/* DPDP */}
+          <div className="animate-fade-up">
+            <h2 className="text-xl font-semibold mb-2">
+              7. Your Rights under the Digital Personal Data Protection Act, 2023
+            </h2>
+            <p className="mb-3 leading-relaxed">
+              We process your personal data only with your consent or for other
+              purposes the Act permits. Where we rely on consent, you can:
+            </p>
+            <ul className="list-disc list-inside text-gray-700 space-y-1">
+              <li>Withdraw your consent at any time, as easily as you gave it</li>
+              <li>Ask for a summary of the personal data we hold and how we use it</li>
+              <li>Ask us to correct, complete, update or erase your data</li>
+              <li>Nominate another person to exercise these rights on your behalf</li>
+              <li>Raise a grievance with us and, if unresolved, approach the Data Protection Board of India</li>
+            </ul>
+            <p className="mt-3 leading-relaxed">
+              To use any of these rights, email{" "}
+              <a className="text-[var(--color-primary)] underline" href="mailto:info@punjabbulls.com">
+                info@punjabbulls.com
+              </a>
+              . We will keep your data only as long as needed for the purpose
+              you agreed to, and then delete it unless the law requires us to
+              keep it.
+            </p>
+          </div>
+
           {/* Changes */}
           <div className="animate-fade-up">
             <h2 className="text-xl font-semibold mb-2">7. Changes to This Policy</h2>
