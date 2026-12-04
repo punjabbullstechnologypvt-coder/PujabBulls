@@ -18,6 +18,7 @@ import Privacy from "./Pages/Privacy";
 import Products from "./Pages/Products";
 import About from "./Pages/About";
 import Contact from "./Pages/Contact";
+import Consent from "./Pages/Consent";
 import PrivacyPolicy from "./Pages/Privacy";
 import Terms from "./Pages/Terms";
 // import Chatbot from "./components/Chatbot/Chatbot";
@@ -127,6 +128,7 @@ function App() {
           <Route path="/products" element={<Products />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/consent" element={<Consent />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/blogs" element={<Blogs />} />
