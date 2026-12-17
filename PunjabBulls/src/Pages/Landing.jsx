@@ -26,6 +26,7 @@ import {
   Quote,
 } from "lucide-react";
 import { GoogleReCaptchaCheckbox } from "@google-recaptcha/react";
+import ConsentNotice, { NOTICE_VERSION } from "../components/ConsentNotice";
 import SEO from "../components/SEO";
 import { staticRouteMeta } from "../seo/routes";
 import { SITE_URL } from "../seo/site";
@@ -171,6 +172,11 @@ export default function Landing() {
   const [recaptchaToken, setRecaptchaToken] = useState(null);
   const [recaptchaKey, setRecaptchaKey] = useState(0);
 
+  // DPDP consent state
+  const [consent, setConsent] = useState(false);
+  const [marketing, setMarketing] = useState(false);
+  const [consentError, setConsentError] = useState("");
+
   const handleRecaptchaChange = (value) => {
     // Library passes string (token), false (expired), or Error
     setRecaptchaToken(typeof value === "string" ? value : null);
@@ -192,6 +198,16 @@ export default function Landing() {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    // DPDP: consent is mandatory before we process the enquiry
+    if (!consent) {
+      setConsentError(
+        "Please tick the consent box so we can contact you about your enquiry."
+      );
+      return;
+    }
+    setConsentError("");
+
     setSubmitting(true);
 
     try {
@@ -206,6 +222,10 @@ export default function Landing() {
           message: form.message,
           source: "landing-page",
           recaptchaToken,
+          consent,
+          marketing,
+          consentVersion: NOTICE_VERSION,
+          consentAt: new Date().toISOString(),
         },
         { headers: { "Content-Type": "application/json" } }
       );
@@ -223,6 +243,8 @@ export default function Landing() {
         industryOther: "",
         message: "",
       });
+      setConsent(false);
+      setMarketing(false);
     } catch (err) {
       console.error(err);
       setToast({
@@ -436,6 +458,13 @@ export default function Landing() {
               onChange={updateField("message")}
               className="w-full rounded-lg border border-[#0f5132]/20 px-4 py-3 focus:outline-none focus:border-[#0f5132]"
             />
+            <ConsentNotice
+              consent={consent}
+              setConsent={setConsent}
+              marketing={marketing}
+              setMarketing={setMarketing}
+              error={consentError}
+            />
             <div className="flex justify-center">
               <GoogleReCaptchaCheckbox
                 key={recaptchaKey}
@@ -444,7 +473,7 @@ export default function Landing() {
             </div>
             <button
               type="submit"
-              disabled={submitting || !recaptchaToken}
+              disabled={submitting || !recaptchaToken || !consent}
               className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#0f5132] text-white px-6 py-3 font-semibold hover:bg-[#0d4429] disabled:opacity-60 disabled:cursor-not-allowed"
             >
               {submitting ? "Sending..." : "Request Callback"}
