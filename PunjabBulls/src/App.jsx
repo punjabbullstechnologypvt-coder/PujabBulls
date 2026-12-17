@@ -33,6 +33,22 @@ import ERPForRice from "./Pages/ERPForRice";
 import GeneratedSeoPage from "./Pages/GeneratedSeoPage";
 import { generatedSeoPages } from "./seo/generatedPages";
 
+function ConsentPage() {
+  const [consent, setConsent] = useState(false);
+  const [marketing, setMarketing] = useState(false);
+  return (
+    <div className="max-w-2xl mx-auto p-6">
+      <Consent
+        consent={consent}
+        setConsent={setConsent}
+        marketing={marketing}
+        setMarketing={setMarketing}
+        error=""
+      />
+    </div>
+  );
+}
+
 function App() {
   const [showSplash, setShowSplash] = useState(() => {
     if (typeof window === "undefined") {
@@ -128,7 +144,7 @@ function App() {
           <Route path="/products" element={<Products />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/consent" element={<Consent />} />
+          <Route path="/consent" element={<ConsentPage />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/blogs" element={<Blogs />} />
